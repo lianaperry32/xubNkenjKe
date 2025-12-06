@@ -1,0 +1,9 @@
+```python
+import random
+
+options = ['A', 'B', 'C', 'D']
+
+for i in range(10):
+    random_option = random.choice(options)
+    print(f"Question {i + 1}: {random_option}")
+```
